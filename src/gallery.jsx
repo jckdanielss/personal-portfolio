@@ -13,7 +13,7 @@ const GALLERY_DATA = {
   klori: {
     title: "Klori",
     blurb: "A calorie & macro tracker I'm building in Flutter — log meals, track water, build recipes, and hit a daily goal.",
-    url: null,
+    url: "https://klori.ogm1.com",
     slides: [
       { bg: "gallery/klori/login.png",    label: "Sign In",        desc: "Email + password or one-tap social login with Google, Facebook, and Apple." },
       { bg: "gallery/klori/home.png",     label: "Home",           desc: "Daily calorie progress, macro ring, AI credits, and hydration all on one screen." },
@@ -40,7 +40,7 @@ const GALLERY_DATA = {
   punchwork: {
     title: "Punchwork",
     blurb: "Attendance and time-tracking web app for a virtual-assistant company. Admins watch a live roster and run reports; employees clock in, take breaks, and review their time logs. Screens use test data.",
-    url: null,
+    url: "https://punchwork.ogm1.com",
     type: "thumbnail",
     slides: [
       { bg: "gallery/punchwork/admin_attendance.png", label: "Admin — Attendance", alt: "Admin attendance overview with clocked-in, on-break, not-clocked-in, and leave counts above a live roster", desc: "Admin home. Live counts for clocked in, on break, not clocked in, and leave requests, plus a searchable roster with each person's status and time log." },
