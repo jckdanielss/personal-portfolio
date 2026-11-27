@@ -29,7 +29,7 @@ const NF_INFO = (theme) => [
   ["uptime",  "since 2023"],
   ["shell",   "terminal.jsx 1.0"],
   ["theme",   theme],
-  ["stack",   "Vue 3 · React · Laravel · PHP"],
+  ["stack",   "Vue 3 · Tailwind · Laravel · PHP"],
   ["tools",   "Three.js · Capacitor · Leaflet"],
   ["gpu",     "WebGL — Three.js renderer"],
   ["memory",  "∞ late-night sessions"],
@@ -76,9 +76,9 @@ function exec(raw, { theme, setTheme, onClose, onMatrix }) {
         { t: "accent", s: "marc daniel u. dela cruz" },
         { t: "dim",    s: "─".repeat(30) },
         { t: "kv",     s: ["role  ", "full-stack developer"] },
-        { t: "kv",     s: ["school", "BSIT · 4th yr · NCST"] },
+        { t: "kv",     s: ["school", "BSIT · NCST · thesis defended"] },
         { t: "kv",     s: ["base  ", "Cavite, Philippines · UTC+8"] },
-        { t: "kv-ok",  s: ["status", "open for freelance · Q3 2026"] },
+        { t: "kv-ok",  s: ["status", "open to OJT, internships, and freelance work"] },
         { t: "kv",     s: ["mail  ", "marcdanieldelacruz599@gmail.com"] },
         { t: "kv",     s: ["github", "github.com/jckdanielss"] },
       ];
@@ -90,7 +90,7 @@ function exec(raw, { theme, setTheme, onClose, onMatrix }) {
           { t: "dir",   s: "drwxr-xr-x  projects/" },
           { t: "dir",   s: "drwxr-xr-x  skills/" },
           { t: "plain", s: "-rw-r--r--  about.json" },
-          { t: "dim",   s: "-rw-r--r--  resume.pdf         [locked until Q3 2026]" },
+          { t: "dim",   s: "-rw-r--r--  resume.pdf" },
           { t: "exec",  s: "-rwxr-xr-x  portfolio.jsx      ← you are here" },
         ];
       }
@@ -109,7 +109,7 @@ function exec(raw, { theme, setTheme, onClose, onMatrix }) {
           { t: "dir",   s: "drwxr-xr-x  2  marc  staff   64  projects/" },
           { t: "dir",   s: "drwxr-xr-x  9  marc  staff  288  skills/" },
           { t: "plain", s: "-rw-r--r--  1  marc  staff  2.1k about.json" },
-          { t: "dim",   s: "-rw-r--r--  1  marc  staff  ??   resume.pdf  [locked]" },
+          { t: "dim",   s: "-rw-r--r--  1  marc  staff  ??   resume.pdf" },
           { t: "exec",  s: "-rwxr-xr-x  1  marc  staff  18k  portfolio.jsx" },
         ];
       }
@@ -122,18 +122,19 @@ function exec(raw, { theme, setTheme, onClose, onMatrix }) {
           { t: "json-b", s: "{" },
           { t: "json",   s: ['  "name"',      '"Marc Daniel U. Dela Cruz"'] },
           { t: "json",   s: ['  "role"',       '"full-stack developer"'] },
-          { t: "json",   s: ['  "edu"',        '"BSIT · 4th yr · NCST"'] },
+          { t: "json",   s: ['  "edu"',        '"BSIT · NCST · thesis defended"'] },
           { t: "json",   s: ['  "base"',       '"Cavite, Philippines · UTC+8"'] },
-          { t: "json",   s: ['  "stack"',      '["Vue 3","React","Laravel","PHP","TypeScript","PostgreSQL"]'] },
-          { t: "json",   s: ['  "tools"',      '["Three.js","Capacitor","Leaflet","Git","Blender","Figma"]'] },
-          { t: "json-g", s: ['  "status"',     '"open — freelance + collabs"'] },
+          { t: "json",   s: ['  "stack"',      '["Vue 3","Tailwind","JavaScript","Laravel","PHP","MySQL"]'] },
+          { t: "json",   s: ['  "tools"',      '["Figma","Three.js","Capacitor","Leaflet","Git","ChatGPT","Claude"]'] },
+          { t: "json-g", s: ['  "status"',     '"open to OJT, internships, and freelance work"'] },
           { t: "json",   s: ['  "vices"',      '["gaming","music","blender fails"]'] },
-          { t: "json",   s: ['  "available"',  '"Q3 2026"'] },
+          { t: "json",   s: ['  "available"',  '"now"'] },
           { t: "json-b", s: "}" },
         ];
       }
       if (args === "resume.pdf") {
-        return [{ t: "warn", s: "access denied — resume unlocks Q3 2026. check back soon." }];
+        window.open("/resume.pdf", "_blank", "noopener");
+        return [{ t: "ok", s: "opening resume.pdf…" }];
       }
       if (args.startsWith("projects/")) {
         const slug = args.slice(9);
@@ -146,7 +147,7 @@ function exec(raw, { theme, setTheme, onClose, onMatrix }) {
             { t: "kv",     s: ["year ", p.year] },
             p.href
               ? { t: "kv-url", s: ["url  ", p.href] }
-              : { t: "dim",    s: "  url   · mobile app — no public URL yet" },
+              : { t: "dim",    s: "  url   · no public URL" },
           ];
         }
         return [
@@ -170,6 +171,7 @@ function exec(raw, { theme, setTheme, onClose, onMatrix }) {
         { t: "kv",    s: ["frontend  ", "Vue 3 + React · Pinia · Tailwind · responsive"] },
         { t: "kv",    s: ["mobile    ", "Capacitor Android — in production"] },
         { t: "kv",    s: ["3D web    ", "Three.js + Blender — CVT configurator shipped"] },
+        { t: "kv",    s: ["AI-assist ", "ChatGPT + Claude · plan, code, debug, review"] },
       ];
 
     case "cd": {
@@ -191,7 +193,7 @@ function exec(raw, { theme, setTheme, onClose, onMatrix }) {
 
     case "open": {
       const query = args.toLowerCase();
-      const aliases = { moto: "cavite-moto-tech", dc: "dc-transport", den: "den-portfolio", klori: "klori" };
+      const aliases = { moto: "cavite-moto-tech", dc: "dc-transport", den: "den-portfolio", klori: "klori", punch: "punchwork" };
       const proj = PROJECTS.find((project, index) =>
         String(index + 1) === query || project.slug === query || project.slug === aliases[query]
       );
@@ -202,7 +204,7 @@ function exec(raw, { theme, setTheme, onClose, onMatrix }) {
       }
       return [
         { t: "error", s: `open: '${args || "(none)"}' not found` },
-        { t: "dim",   s: "use: open moto | dc | den | klori" },
+        { t: "dim",   s: "use: open moto | punch | dc | den | klori" },
       ];
     }
 

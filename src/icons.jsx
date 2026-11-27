@@ -79,6 +79,9 @@ const BRANDS = {
   vercel:    { slug: "vercel",      color: "000000", mono: true  },
   docker:    { slug: "docker",      color: "2496ED", mono: false },
   blender:   { slug: "blender",     color: "E87D0D", mono: false },
+  claude:    { slug: "claude",      color: "D97757", mono: false },
+  // ponytail: openai was dropped from simpleicons.org; pin the last simple-icons release that has it
+  chatgpt:   { src: "https://cdn.jsdelivr.net/npm/simple-icons@9.0.0/icons/openai.svg", mono: true },
 };
 
 const TechIcon = ({ name }) => {
@@ -88,7 +91,7 @@ const TechIcon = ({ name }) => {
       <img
         className="tech-logo"
         data-mono={brand.mono ? "true" : "false"}
-        src={`https://cdn.simpleicons.org/${brand.slug}/${brand.color}`}
+        src={brand.src || `https://cdn.simpleicons.org/${brand.slug}/${brand.color}`}
         alt={name}
         width="28"
         height="28"

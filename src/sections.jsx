@@ -130,7 +130,7 @@ function Hero() {
               <div className="status-panel-meta">
                 <div className="meta-block">
                   <span className="k">available</span>
-                  <span className="v">junior roles + freelance · q3 2026</span>
+                  <span className="v">open to OJT, internships, and freelance work</span>
                 </div>
                 <div className="meta-block">
                   <span className="k">working since</span>
@@ -183,38 +183,43 @@ function About() {
           <div className="right">
             ships full products<br/>
             not just prototypes<br/>
-            available Q3 2026
+            open to OJT + freelance
           </div>
         </Reveal>
 
         <div className="about-grid">
           <Reveal className="about-text" delay={100}>
             <p>
-              I got serious about development when assignments became booking flows and dashboards that somebody had to use. School gave me the foundation. Client work and capstone deadlines taught me to trace the awkward paths before they turn into support messages.
+              I got serious about development when assignments became booking flows and dashboards that somebody had to use. School gave me the foundation. Client work and thesis deadlines taught me to trace the awkward paths before they turn into support messages.
             </p>
             <p>
-              Cavite Moto-Tech Hub gave me the chance to model seven roles across bookings, inventory, service work, billing, and reporting. D.C. Transport pushed me into route rules, map pinning, OTP verification, and quotes. I handle the schema, API, interface, and deploy because those decisions shape each other.
+              I was the main programmer on Cavite Moto-Tech Hub, my thesis project, which meant modeling seven roles across bookings, inventory, service work, billing, and reporting. D.C. Transport pushed me into route rules, map pinning, OTP verification, and quotes. I handle the schema, API, interface, and deploy because those decisions shape each other.
             </p>
             <p>
-              Outside code, I spend too long in games, reorganize playlists, and keep returning to <span className="highlight">Blender</span>. I am finishing BSIT at NCST and building from Cavite.
+              Outside code, I spend too long in games, reorganize playlists, and keep returning to <span className="highlight">Blender</span>. I&rsquo;ve defended my BSIT thesis at NCST and I&rsquo;m still building from Cavite.
             </p>
           </Reveal>
 
-          <Reveal className="about-card" delay={220} as="aside">
-            <div className="card-head">
-              <span className="dots"><i></i><i></i><i></i></span>
-              about.json
+          <Reveal className="about-card" delay={120} as="aside" aria-labelledby="profile-name">
+            <p className="profile-status">
+              <span className="profile-status-dot" aria-hidden="true" />
+              <span><strong>Available now.</strong> Open to OJT, internships, and freelance work.</span>
+            </p>
+            <h3 className="profile-name" id="profile-name">Marc Daniel U. Dela Cruz</h3>
+            <p className="profile-role">Full-stack developer · Cavite, PH</p>
+            <dl className="profile-facts">
+              <div><dt>Education</dt><dd>BSIT, NCST</dd></div>
+              <div><dt>Thesis project</dt><dd>Cavite Moto-Tech Hub, main programmer</dd></div>
+              <div><dt>Builds</dt><dd>Booking, inventory, and pricing tools</dd></div>
+            </dl>
+            <div className="profile-actions">
+              <a className="btn primary" href="#contact" data-cursor-hover>
+                <Icon.mail width={14} height={14} /> get in touch
+              </a>
+              <a className="btn ghost" href="/resume.pdf" download="Marc_Daniel_Dela_Cruz_Resume.pdf" data-cursor-hover>
+                <Icon.download width={14} height={14} /> cv
+              </a>
             </div>
-            <div className="row"><span className="k">name</span><span className="v">"Marc Daniel U. Dela Cruz"</span></div>
-            <div className="row"><span className="k">role</span><span className="v">"full-stack dev"</span></div>
-            <div className="row"><span className="k">edu</span><span className="v">"BSIT · 4th yr"</span></div>
-            <div className="row"><span className="k">stack</span><span className="v">[vue, react, laravel, php, ts, postgres]</span></div>
-            <div className="row"><span className="k">status</span>
-              <span className="v"><span className="pill">● open</span>freelance + collabs</span>
-            </div>
-            <div className="row"><span className="k">vices</span><span className="v">"gaming, music, blender fails"</span></div>
-            <div className="comment">// last updated · May 2026</div>
-            <div className="comment" style={{ marginTop: "6px", opacity: ".7" }}>// press ` to go deeper</div>
           </Reveal>
         </div>
       </div>
@@ -224,6 +229,8 @@ function About() {
 
 /* ─── Stack ─── */
 function Stack() {
+  // Self-assessed. "pro" = shared 80%+ range; "limited" = no number on purpose; none = no score given.
+  const P = "pro", L = "limited";
   const groups = [
     {
       id: "frontend",
@@ -231,32 +238,32 @@ function Stack() {
       tag: "client side",
       hint: "what users actually see",
       items: [
-        { name: "Vue 3",   cat: "ui",      icon: "vue"      },
-        { name: "Vite",    cat: "build",   icon: "vite"     },
-        { name: "Tailwind",cat: "styling", icon: "tailwind" },
-        { name: "Figma",   cat: "design",  icon: "figma"    },
-        { name: "React",      cat: "ui",       icon: "react"      },
-        { name: "TypeScript", cat: "lang",     icon: "ts"         },
-        { name: "JavaScript", cat: "lang",     icon: "javascript" },
-        { name: "Bootstrap",  cat: "styling",  icon: "bootstrap"  },
-        { name: "shadcn/ui",  cat: "components", icon: "shadcnui" },
-        { name: "Vue Router", cat: "routing",  icon: "vuerouter"  },
+        { name: "Vue 3",      cat: "ui",         icon: "vue",        level: P },
+        { name: "Tailwind",   cat: "styling",    icon: "tailwind",   level: P },
+        { name: "Figma",      cat: "design",     icon: "figma",      level: P },
+        { name: "JavaScript", cat: "lang",       icon: "javascript", level: P },
+        { name: "Bootstrap",  cat: "styling",    icon: "bootstrap",  level: P },
+        { name: "shadcn/ui",  cat: "components", icon: "shadcnui",   level: P },
+        { name: "React",      cat: "ui",         icon: "react",      level: L },
+        { name: "TypeScript", cat: "lang",       icon: "ts",         level: L },
+        { name: "Vue Router", cat: "routing",    icon: "vuerouter",  level: L },
       ],
     },
     {
       id: "backend",
       label: "Backend",
       tag: "server side",
-      hint: "framework, lang & db",
+      hint: "framework, lang, db & payments",
       items: [
-        { name: "Laravel", cat: "framework", icon: "laravel" },
-        { name: "PHP",     cat: "lang",      icon: "php"     },
-        { name: "MySQL",   cat: "database",  icon: "mysql"   },
-        { name: "Pusher",  cat: "realtime",  icon: "pusher"  },
-        { name: "PostgreSQL",        cat: "database", icon: "postgres" },
-        { name: "Supabase",          cat: "backend",  icon: "supabase" },
-        { name: "Firebase",          cat: "backend",  icon: "firebase" },
-        { name: "MongoDB",           cat: "database", icon: "mongodb"  },
+        { name: "Laravel",    cat: "framework", icon: "laravel"  },
+        { name: "PHP",        cat: "lang",      icon: "php"      },
+        { name: "MySQL",      cat: "database",  icon: "mysql"    },
+        { name: "Pusher",     cat: "realtime",  icon: "pusher"   },
+        { name: "PayMongo",   cat: "payments",  icon: "paymongo" },
+        { name: "PostgreSQL", cat: "database",  icon: "postgres", level: L },
+        { name: "Firebase",   cat: "backend",   icon: "firebase", level: L },
+        { name: "Supabase",   cat: "backend",   icon: "supabase" },
+        { name: "MongoDB",    cat: "database",  icon: "mongodb"  },
       ],
     },
     {
@@ -269,9 +276,19 @@ function Stack() {
         { name: "Capacitor", cat: "mobile", icon: "capacitor" },
         { name: "Leaflet",   cat: "maps",   icon: "leaflet"   },
         { name: "Git",       cat: "vcs",    icon: "git"       },
-        { name: "GitHub",        cat: "repo",       icon: "github"   },
-        { name: "Vercel",        cat: "deploy",     icon: "vercel"   },
-        { name: "Blender",       cat: "3d",         icon: "blender"  },
+        { name: "GitHub",    cat: "repo",   icon: "github"    },
+        { name: "Vercel",    cat: "deploy", icon: "vercel"    },
+        { name: "Blender",   cat: "3d",     icon: "blender"   },
+      ],
+    },
+    {
+      id: "ai",
+      label: "AI Tools",
+      tag: "assistants",
+      hint: "planning · coding · review",
+      items: [
+        { name: "ChatGPT", cat: "assistant", icon: "chatgpt" },
+        { name: "Claude",  cat: "assistant", icon: "claude"  },
       ],
     },
   ];
@@ -289,7 +306,7 @@ function Stack() {
           </div>
           <div className="right">
             {totalItems} things I trust,<br/>
-            split across 3 layers.
+            split across {groups.length} groups.
           </div>
         </Reveal>
 
@@ -311,10 +328,17 @@ function Stack() {
               <div className="stack-grid">
                 {g.items.map((it, i) => (
                   <div className="stack-chip" data-cursor-hover key={it.name}
-                    style={{ transitionDelay: `${i * 20}ms` }}>
+>
                     <div className="icon"><TechIcon name={it.icon} /></div>
                     <div className="name">{it.name}</div>
                     <div className="cat">{it.cat}</div>
+                    {it.level === P && (
+                      <div className="level level-pro">
+                        <span className="level-text">Proficient · 80%+</span>
+                        <span className="level-bar" aria-hidden="true"><i /></span>
+                      </div>
+                    )}
+                    {it.level === L && <div className="level level-limited"><span className="level-text">Limited experience</span></div>}
                   </div>
                 ))}
               </div>
@@ -391,6 +415,12 @@ function TechSkills() {
       desc: "Three.js-powered interactive experiences inside the browser. Built a live CVT part configurator for a motorcycle ERP — users pick and preview real components in 3D.",
       tags: ["Three.js", "WebGL", "Blender"],
       usedIn: { label: "Moto-Tech Hub", href: "https://cavitemototech.ogm1.com" },
+    },
+    {
+      name: "AI-Assisted Development",
+      short: "AI",
+      desc: "Proficient in using AI tools to support software and web development, including planning, coding, debugging, and reviewing changes.",
+      tags: ["ChatGPT", "Claude", "code review"],
     },
   ];
 
@@ -528,6 +558,7 @@ function CaseFile({ project, onClose }) {
         <div>
           <span className="case-file-label">case file</span>
           <h3 id={`${project.slug}-case-title`}>{project.title}</h3>
+          {project.role && <p className="case-file-role">Role: {project.role}</p>}
         </div>
         <button type="button" className="case-file-close" onClick={onClose}>close</button>
       </header>
@@ -554,9 +585,13 @@ function CaseFile({ project, onClose }) {
         {project.caseFile.screens && (
           <div className={`case-file-screens${project.slug === "klori" ? " case-file-screens-mobile" : ""}`}>
             {project.caseFile.screens.map((screen) => (
-              <button key={screen.src} type="button" onClick={openGallery} aria-label={`Open ${screen.alt} in gallery`}>
-                <img src={screen.src} alt={screen.alt} width={screen.width} height={screen.height} loading="lazy" />
-              </button>
+              project.gallery ? (
+                <button key={screen.src} type="button" onClick={openGallery} aria-label={`Open ${screen.alt} in gallery`}>
+                  <img src={screen.src} alt={screen.alt} width={screen.width} height={screen.height} loading="lazy" />
+                </button>
+              ) : (
+                <img key={screen.src} src={screen.src} alt={screen.alt} width={screen.width} height={screen.height} loading="lazy" />
+              )
             ))}
           </div>
         )}
@@ -622,7 +657,10 @@ function Projects() {
                       }
                     }}
                   >
-                    <span className="title">{project.title}</span>
+                    <span className="title">
+                      {project.title}
+                      {project.role && <span className="project-role">{project.role}</span>}
+                    </span>
                     <span className="meta">
                       <span className="desc">{project.desc}</span>
                       <span className="stack-used">{project.stack}</span>
@@ -648,10 +686,10 @@ function Journey() {
     {
       when: "2026 · NOW",
       version: "v3.0.0",
-      what: "Final year + open for work",
-      where: "BSIT · finishing strong",
-      detail: "Wrapping up my capstone while shipping client and personal projects on the side. Open to junior / intern roles from Q3 2026.",
-      tags: ["thesis", "freelance", "open to work"],
+      what: "Thesis defended + open for work",
+      where: "BSIT · National College of Science and Technology",
+      detail: "Defended my thesis, Cavite Moto-Tech Hub, where I was the main programmer. Currently looking for OJT, internship, or freelance opportunities.",
+      tags: ["thesis defended", "OJT", "freelance"],
     },
     {
       when: "2025",
@@ -725,7 +763,7 @@ function Contact() {
             got something <span className="accent-word">weird</span><br/>to build?
           </h2>
           <p style={{ color: "var(--ink-soft)", fontSize: 18, maxWidth: 540, margin: "0 auto", textWrap: "pretty" }}>
-            I&rsquo;m taking on a few freelance projects after thesis. Custom platforms, internal tools, and very specific 3D side-quests welcome.
+            I&rsquo;ve defended my thesis and am currently looking for OJT, internship, or freelance opportunities. Custom platforms, internal tools, and very specific 3D side-quests welcome.
           </p>
           <button className="email-btn" onClick={copy} data-cursor-hover data-magnet>
             <Icon.mail width={16} height={16} className="email-btn-icon" />

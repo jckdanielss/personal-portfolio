@@ -24,25 +24,29 @@ const GALLERY_DATA = {
   },
   cavitemototech: {
     title: "Cavite Moto-Tech Hub",
-    blurb: "ERP for motorcycle shops in the Philippines. Booking, inventory, billing, a 3D CVT configurator, and seven roles from customer to super admin — all in one system.",
+    blurb: "My thesis project, where I was the main programmer. ERP for motorcycle shops in the Philippines. Booking, inventory, billing, a 3D CVT configurator, and seven roles from customer to super admin — all in one system.",
     url: "https://cavitemototech.ogm1.com",
     type: "thumbnail",
     slides: [
-      { bg: "gallery/cavite_mototech/dashboard.png",           label: "Home",              desc: "Landing page for the platform. Shows the CVT customizer pitch, shop listings teaser, and quick CTAs for new users." },
-      { bg: "gallery/cavite_mototech/dashboard_2.png",         label: "Shop Suggestions",  desc: "Landing page shop section. Shows nearby shops with ratings, distance, offered services, and quick links to parts and booking." },
-      { bg: "gallery/cavite_mototech/shops_page.png",          label: "Shop Directory",    desc: "All registered shops listed with ratings, distance, and available service types. Filterable by location and specialty." },
-      { bg: "gallery/cavite_mototech/shops_inspect.png",       label: "Shop Profile",      desc: "Single shop page: hours, offered services, contact details, and customer reviews. Customers book directly from here." },
-      { bg: "gallery/cavite_mototech/shops_get_direction.png", label: "Get Directions",    desc: "Leaflet map with a route drawn to the selected shop. No Google Maps API needed — runs on OpenStreetMap tiles." },
-      { bg: "gallery/cavite_mototech/parts_page.png",          label: "Parts Catalog",     desc: "Full parts inventory with live stock counts, pricing, and compatibility tags per bike model." },
-      { bg: "gallery/cavite_mototech/parts_page2.png",         label: "Parts — Filtered",  desc: "Category drill-down view. Bulk-select parts to build a purchase order or do a stock adjustment in one shot." },
-      { bg: "gallery/cavite_mototech/parts_page3.png",         label: "Parts — By Model",  desc: "Model-specific lookup. Type a bike model and the catalog narrows to only compatible parts." },
-      { bg: "gallery/cavite_mototech/parts_page4.png",         label: "Parts — Stock View","desc": "Stock status at a glance: green for available, red for critical. One click adds to a purchase order." },
-      { bg: "gallery/cavite_mototech/parts_inspect.png",       label: "Part Detail",       desc: "Single part page: specs, compatible models, supplier info, and a full history of stock movements." },
-      { bg: "gallery/cavite_mototech/services_page.png",       label: "Services",          desc: "Public service menu with base pricing and estimated job time. Customers see this when choosing what to book." },
-      { bg: "gallery/cavite_mototech/services_page2.png",      label: "Services — Admin",  desc: "Shop admin panel for services. Add jobs, set pricing, and toggle whether a service is currently offered." },
-      { bg: "gallery/cavite_mototech/about_page.png",          label: "About",             desc: "Platform overview page. Explains what Moto-Tech Hub does, who it's for, and how the role system works." },
-      { bg: "gallery/cavite_mototech/about_page2.png",         label: "About — Stack",     desc: "Tech credits section. Lists Vue 3, Laravel, Three.js, Capacitor, and the people behind the build." },
-      { bg: "gallery/cavite_mototech/3d_customization.png",    label: "3D CVT Customizer", desc: "Three.js CVT configurator. Pick roller weight, belt, and pulley components and see the assembly rotate in 3D before adding to cart." },
+      { bg: "gallery/cavite_mototech/home_current.png",       label: "Home",              alt: "Homepage with a rotating 3D CVT model beside the parts and repairs pitch", desc: "Current landing page. The live 3D CVT model sits beside shop, parts, and service counts, with Assembled, Exploded, and X-ray toggles." },
+      { bg: "gallery/cavite_mototech/customizer_current.png", label: "3D CVT Workbench",  alt: "CVT workbench showing a 3D CVT assembly and the build setup panel", desc: "Three.js CVT workbench. Pick your motorcycle, inspect the 52-part assembly in assembled, exploded, or x-ray view, and plan part changes before buying." },
+      { bg: "gallery/cavite_mototech/home_compare.png",       label: "Home — Why Use It", alt: "Homepage section listing real stock, known shops, and verified reviews, above service category cards", desc: "Homepage value section: real stock only, every part tied to its shop, and reviews tied to finished paid jobs. Category cards below lead into parts, shops, services, and the 3D builder." },
+      { bg: "gallery/cavite_mototech/about_current.png",      label: "About",             alt: "About page hero with a 3D CVT belt and pulley model tagged Workshops, Parts, and Bookings", desc: "About page. Explains how the hub connects riders and local shops, with a 3D CVT render as the hero." },
+      { bg: "gallery/cavite_mototech/manager_dashboard.png",  label: "Manager Dashboard", alt: "Shop manager dashboard with today's assigned, ongoing, and pending jobs and quick navigation", desc: "Shop manager view. Today's jobs at a glance, mechanic availability, and shortcuts to bookings, services, inventory, procurement, and alerts. Test shop data." },
+      { bg: "gallery/cavite_mototech/owner_revenue.png",      label: "Owner — Revenue",   alt: "Shop owner revenue and sales overview with revenue, expenses, and net profit cards and a trend chart", desc: "Shop owner finance view. Revenue, job income, expenses, and net profit for the period, with a verified revenue trend. Test shop data." },
+      { bg: "gallery/cavite_mototech/services_current.png",   label: "Services",          alt: "Services page with a 3D customizer link and filterable service list", desc: "Public service menu with filters by service type and a direct entry into the 3D customizer." },
+    ],
+  },
+  punchwork: {
+    title: "Punchwork",
+    blurb: "Attendance and time-tracking web app for a virtual-assistant company. Admins watch a live roster and run reports; employees clock in, take breaks, and review their time logs. Screens use test data.",
+    url: null,
+    type: "thumbnail",
+    slides: [
+      { bg: "gallery/punchwork/admin_attendance.png", label: "Admin — Attendance", alt: "Admin attendance overview with clocked-in, on-break, not-clocked-in, and leave counts above a live roster", desc: "Admin home. Live counts for clocked in, on break, not clocked in, and leave requests, plus a searchable roster with each person's status and time log." },
+      { bg: "gallery/punchwork/reports.png",          label: "Admin — Reports",    alt: "Attendance report table with present days, total hours, overtime, lateness, and overbreak per employee", desc: "Attendance reports by date range and department: present days, total hours, overtime, late arrivals, and overbreaks, with PDF export." },
+      { bg: "gallery/punchwork/punch_clock.png",      label: "Employee — Punch Clock", alt: "Employee punch clock showing attendance time, clocked-out status, and a Clock in button", desc: "Employee home. One clock-in button, the company attendance time next to the device time, and today's worked time and breaks." },
+      { bg: "gallery/punchwork/time_logs.png",        label: "Employee — Time Logs", alt: "Employee time logs listing an overnight shift with breaks and overtime", desc: "Time logs with filters. Each shift shows clock-in and clock-out, breaks, and overtime, including overnight shifts." },
     ],
   },
   dctranspo: {
@@ -339,11 +343,11 @@ function ThumbnailGallery({ data, onClose }) {
         </div>
 
         <div className="image-thumbnail-carousel">
-          <section className="image-display" onClick={() => setFullscreen(true)} title="Click to expand">
+          <section className="image-display" onClick={() => setFullscreen(true)}>
             <div className="tgscreen">
-              <img src={slide.bg} alt={slide.label || ""} />
+              <img key={slide.bg} className="tg-fade" src={slide.bg} alt={slide.alt || slide.label || ""} />
             </div>
-            <div className="tg-zoom-hint">⤢</div>
+            <button type="button" className="tg-zoom-hint" aria-label={`Expand ${slide.label || "screen"}`}>⤢</button>
           </section>
 
           {/* Caption: label + description sits between image and thumbnails */}
@@ -366,14 +370,10 @@ function ThumbnailGallery({ data, onClose }) {
             </button>
             <ul className="carousel__slider" ref={sliderRef}>
               {data.slides.map((s, i) => (
-                <li
-                  key={i}
-                  className={`carousel__slide${i === activeIdx ? " active" : ""}`}
-                  onClick={() => setActiveIdx(i)}
-                >
-                  <div className="tg-thumbnail">
-                    <img loading="lazy" src={s.bg} alt={s.label || ""} />
-                  </div>
+                <li key={i} className={`carousel__slide${i === activeIdx ? " active" : ""}`}>
+                  <button type="button" className="tg-thumbnail" onClick={() => setActiveIdx(i)} aria-label={`Show ${s.label}`} aria-current={i === activeIdx ? "true" : undefined}>
+                    <img loading="lazy" src={s.bg} alt="" />
+                  </button>
                 </li>
               ))}
             </ul>
@@ -394,7 +394,7 @@ function ThumbnailGallery({ data, onClose }) {
 
       {fullscreen && (
         <div className="tg-fullscreen" onClick={() => setFullscreen(false)}>
-          <img src={slide.bg} alt={slide.label || ""} />
+          <img src={slide.bg} alt={slide.alt || slide.label || ""} />
           <button className="tg-fullscreen-close" onClick={() => setFullscreen(false)} aria-label="Close fullscreen">×</button>
         </div>
       )}
